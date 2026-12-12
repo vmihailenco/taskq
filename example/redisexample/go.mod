@@ -1,6 +1,6 @@
 module github.com/vmihailenco/taskq/example/redisexample
 
-go 1.17
+go 1.25
 
 require (
 	github.com/go-redis/redis/v8 v8.11.5
@@ -16,7 +16,7 @@ require (
 	github.com/go-redis/redis_rate/v9 v9.1.2 // indirect
 	github.com/google/uuid v1.3.0 // indirect
 	github.com/hashicorp/golang-lru v0.5.4 // indirect
-	github.com/klauspost/compress v1.15.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.3.5 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 )
