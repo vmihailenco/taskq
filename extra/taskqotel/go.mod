@@ -1,6 +1,6 @@
 module github.com/vmihailenco/taskq/extra/taskqotel/v3
 
-go 1.17
+go 1.25
 
 replace github.com/vmihailenco/taskq/v3 => ../..
 
@@ -8,7 +8,6 @@ require (
 	github.com/vmihailenco/taskq/v3 v3.2.9
 	go.opentelemetry.io/otel v1.6.3
 	go.opentelemetry.io/otel/trace v1.6.3
-
 )
 
 require (
@@ -21,7 +20,7 @@ require (
 	github.com/go-redis/redis/v8 v8.11.5 // indirect
 	github.com/go-redis/redis_rate/v9 v9.1.2 // indirect
 	github.com/hashicorp/golang-lru v0.5.4 // indirect
-	github.com/klauspost/compress v1.15.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/vmihailenco/msgpack/v5 v5.3.5 // indirect
 	github.com/vmihailenco/tagparser/v2 v2.0.0 // indirect
 )
